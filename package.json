@@ -1,0 +1,14 @@
+{
+  "name": "jrs-bot",
+  "version": "1.0.0",
+  "description": "JRS WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
